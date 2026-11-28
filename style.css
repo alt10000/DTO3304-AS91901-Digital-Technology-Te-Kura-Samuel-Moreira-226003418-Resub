@@ -270,7 +270,7 @@ body {
 
 /* hover colour: match this to the country's highlight colour on the map later */
 .country:hover .name {
-    color: #2a6ebb;
+    color: #1a5fb4;
 }
 
 /* ---------- Accessibility ---------- */
@@ -718,7 +718,7 @@ body.guide-page {
 }
 
 .source-item a:hover {
-    color: #2a6ebb;
+    color: #1a5fb4;
 }
 
 /* footer */
