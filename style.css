@@ -397,7 +397,6 @@ body.country-page {
     text-align: center;
     background: #000;
     color: #fff;
-    border-bottom: 4px solid #c5dcff;
 }
 
 .country-header h1 {
@@ -464,7 +463,8 @@ body.country-page {
     width: 100%;
     aspect-ratio: 3 / 2;
     object-fit: cover;
-    background: #ddd;            /* keeps the box visible while images are placeholders */
+    margin-bottom: -1px;         /* overlaps each flag by 1px so no thin line shows between them */
+    background: #000;            /* matches the column, so nothing light shows through a gap */
     font-size: 0.8rem;
 }
 
