@@ -848,19 +848,16 @@ body.guide-page {
     margin-top: 18px;
 }
 .compare-card { margin: 0; text-align: center; }
-/* outlined box that keeps every flag the same shape */
+/* outlined box that wraps tightly around each flag */
 .compare-card-image {
     border: 5px solid #000;
     border-radius: 20px;
     overflow: hidden;            /* rounds the flag's corners */
-    background: #f0f0f0;
-    aspect-ratio: 3 / 2;
 }
 .compare-card-image img {
     display: block;
     width: 100%;
-    height: 100%;
-    object-fit: contain;
+    height: auto;                /* the border wraps the flag itself, with no grey gaps */
 }
 .compare-card figcaption { margin-top: 8px; font-size: 0.95rem; line-height: 1.35; }
 .compare-card figcaption strong { display: block; font-family: "Bree Serif", serif; font-size: 1.05rem; }
