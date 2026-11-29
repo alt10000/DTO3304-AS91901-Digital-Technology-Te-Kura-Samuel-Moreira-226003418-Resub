@@ -1691,6 +1691,7 @@
         document.getElementById("zoom-reset").addEventListener("click", function () { fitView(); closePopup(); });
         fitView();
 
+        // opens the popup when a country is clicked
         map.addEventListener("click", function (e) {
             if (moved) { moved = false; return; }   // that was a drag, not a click
             // finds which country was clicked, or closes the popup if it was the sea

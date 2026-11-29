@@ -199,6 +199,7 @@ body {
     z-index: 2;
 }
 
+/* white search bar at the top of the sidebar, with a blue line underneath */
 .sidebar-search {
     flex: 0 0 auto;              /* stays fixed at the top while the list scrolls */
     width: 100%;
@@ -214,11 +215,13 @@ body {
     font-size: 1rem;
 }
 
+/* grey hint text shown while the search bar is empty */
 .sidebar-search::placeholder {
     color: #555;
     opacity: 1;
 }
 
+/* turns pale blue while typing in it */
 .sidebar-search:focus {
     background: #eef7ff;
 }
@@ -403,6 +406,7 @@ body.country-page {
     font-size: 3rem;
 }
 
+/* back button on the country pages, same look as the buttons on the other pages */
 .back-link {
     position: absolute;
     top: 50%;
@@ -419,6 +423,7 @@ body.country-page {
     transition: transform 0.15s;
 }
 
+/* grows slightly and darkens on hover, keeping its vertical centring */
 .back-link:hover {
     transform: translateY(-50%) scale(1.08);
     background: rgba(0, 0, 0, 0.85);
@@ -519,6 +524,7 @@ body.country-page {
 }
 
 @media (max-width: 700px) {
+    /* on phones the back button sits above the title instead of beside it */
     .back-link {
         position: static;
         display: block;
@@ -536,6 +542,7 @@ body.country-page {
     }
 }
 
+/* stops the side flags moving for people who turn motion off */
 @media (prefers-reduced-motion: reduce) {
     .side-track { animation: none; }
 }
@@ -560,6 +567,7 @@ body.country-page {
     border-bottom: 4px solid #000;
 }
 
+/* short italic intro above the flag entries */
 .flag-intro {
     font-style: italic;
 }
@@ -609,6 +617,7 @@ body.guide-page {
     z-index: 2;
 }
 
+/* home / map / information buttons in the header, shared by the map and information pages */
 .guide-nav a {
     padding: 8px 20px;
     background: rgba(0, 0, 0, 0.6);
@@ -621,6 +630,7 @@ body.guide-page {
     transition: transform 0.15s;
 }
 
+/* grows slightly and darkens on hover */
 .guide-nav a:hover {
     transform: scale(1.08);
     background: rgba(0, 0, 0, 0.85);
